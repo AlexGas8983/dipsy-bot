@@ -5,7 +5,7 @@ import json
 import os
 
 # --- НАСТРОЙКИ ---
-TOKEN = '8932069312:AAGqpOyutUGyNTVo6PE1A-4mcFLpUUb_fZg'
+TOKEN = '8932069312:AAFOA5BbZpBrb8e0QzAy3wUsDAtiuPzAjLQ'
 PROXYAPI_KEY = 'sk-nOTJGbogFIDVODwvdGvMUexjYnzdxvqs'
 ADMIN_ID = 7671055638
 
